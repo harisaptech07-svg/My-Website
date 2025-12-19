@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>DGaming | Support</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+/* ================= BACKGROUND ================= */
+body{
+    background:url("Images/background.jpg") no-repeat center center fixed;
+    background-size:cover;
+    color:white;
+}
+
+/* ===== UNIVERSAL FIXED NAVBAR ===== */
+html, body{
+    margin:0;
+    padding:0;
+}
+
+/* NAVBAR */
+nav{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+
+    height:62px;
+    padding:0 18px;
+
+    position:fixed;
+    top:0;
+    left:0;
+    width:100%;
+    z-index:1000;
+
+    background:#000000e6;              /* dark transparent */
+    border-bottom:2px solid #00f7ff;    /* glowing blue line */
+}
+
+/* Logo fix (removes tiny gap) */
+nav img{
+    display:block;
+}
+
+/* Menu */
+nav ul{
+    display:flex;
+    list-style:none;
+    gap:12px;   /* tight spacing */
+    margin:0;
+    padding:0;
+}
+
+nav ul li a{
+    color:white;
+    text-decoration:none;
+    font-weight:bold;
+    padding:6px 10px;
+}
+
+/* Optional button (if used) */
+nav button{
+    padding:8px 15px;
+    background:#00f7ff;
+    border:none;
+    border-radius:5px;
+    font-weight:bold;
+    cursor:pointer;
+}
+
+
+/* ================= SUPPORT BOX ================= */
+.support-section{
+    padding-top:130px;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+.support-box{
+    width:550px;
+    background:#0b0b14cc;
+    padding:35px;
+    border-radius:20px;
+
+    border:2px solid #00f7ff;
+    box-shadow:0 0 40px rgba(0,247,255,0.4),
+               inset 0 0 25px rgba(0,247,255,0.2);
+
+    transform:perspective(700px) rotateX(5deg);
+    transition:.4s;
+}
+
+.support-box:hover{
+    transform:perspective(700px) rotateX(0deg) scale(1.02);
+    box-shadow:0 0 60px #00f7ff;
+}
+
+.support-box h2{
+    text-align:center;
+    color:#00f7ff;
+    text-shadow:0 0 20px #00f7ff;
+    margin-bottom:20px;
+}
+
+/* ================= FORM ================= */
+input, textarea{
+    width:100%;
+    padding:12px;
+    margin:10px 0;
+    border:none;
+    outline:none;
+    color:white;
+    background:#101028;
+    border-radius:8px;
+
+    border:1px solid #00f7ff;
+    box-shadow:inset 0 0 10px rgba(0,247,255,0.4);
+    transition:.3s;
+}
+
+input:focus, textarea:focus{
+    box-shadow:0 0 25px #00f7ff,
+               inset 0 0 15px rgba(0,247,255,0.7);
+}
+
+textarea{
+    height:120px;
+    resize:none;
+}
+
+/* ================= GLOW BUTTON ================= */
+button{
+    width:100%;
+    padding:14px;
+    border:none;
+    cursor:pointer;
+    font-size:18px;
+    font-weight:bold;
+
+    color:black;
+    background:linear-gradient(135deg,#00f7ff,#00aaff);
+    border-radius:8px;
+
+    box-shadow:
+        0 0 20px #00f7ff,
+        0 0 40px rgba(0,247,255,0.7),
+        inset 0 0 10px rgba(255,255,255,0.6);
+
+    transition:.4s;
+    animation:neonPulse 2s infinite alternate;
+}
+
+button:hover{
+    transform:scale(1.08);
+    background:linear-gradient(135deg,#00aaff,#00f7ff);
+    box-shadow:
+        0 0 30px #00f7ff,
+        0 0 60px #00f7ff,
+        inset 0 0 18px white;
+}
+
+/* Neon Animation */
+@keyframes neonPulse{
+    0%{
+        box-shadow:
+        0 0 15px #00f7ff,
+        0 0 35px rgba(0,247,255,0.6);
+    }
+    100%{
+        box-shadow:
+        0 0 30px #00f7ff,
+        0 0 70px rgba(0,247,255,0.9);
+    }
+}
+
+/* ================= FOOTER ================= */
+footer{
+    margin-top:40px;
+    padding:25px;
+    text-align:center;
+    background:#0b0b14d9;
+    box-shadow:0 -5px 30px #00f7ff;
+}
+
+footer h2{
+    color:#00f7ff;
+    text-shadow:0 0 20px #00f7ff;
+}
+
+footer p{
+    color:#ccc;
+    font-size:14px;
+}
+logo{
+    height:60px;
+    width:85px;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+}
+
+.logo img{
+    height:100%;
+    width:100%;
+    object-fit:cover;
+    border-radius:8px;
+    box-shadow:0 0 20px #00f7ff;
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- ================= NAVBAR ================= -->
+<nav>
+    <img src="Images/logo.jpg" width="80">
+
+   <ul>
+<li><a href="index.html">Home</a></li>
+<li><a href="GamesList.html">GamesList</a></li>
+<li><a href="AboutUs.html">About Us</a></li>
+<li><a href="Categories.html">Categories</a></li>
+<li><a href="Support.html">Support</a></li>
+</ul>
+</nav>
+
+<!-- ================= SUPPORT FORM ================= -->
+<section class="support-section">
+    <div class="support-box">
+        <h2>Support Center</h2>
+
+        <form>
+            <input type="text" placeholder="Enter Your Name" required>
+            <input type="email" placeholder="Enter Your Email" required>
+            <input type="text" placeholder="Subject" required>
+            <textarea placeholder="Describe your issue..." required></textarea>
+
+            <button type="submit">Submit Request</button>
+        </form>
+    </div>
+</section>
+
+<!-- ================= FOOTER ================= -->
+<footer>
+    <h2>DGaming</h2>
+    <p>© 2025 DGaming. All Rights Reserved.</p>
+</footer>
+
+</body>
+</html>

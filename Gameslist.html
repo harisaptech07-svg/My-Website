@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>DGaming | Games List</title>
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:Arial,sans-serif;}
+body{
+    background:url("Images/background.jpg") no-repeat center center fixed;
+    background-size:cover;
+    color:white;
+}
+html,body{margin:0}
+
+/* NAVBAR */
+nav{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    height:62px;
+    padding:0 18px;
+    position:fixed;
+    top:0;
+    width:100%;
+    z-index:1000;
+    background:#000000e6;
+    border-bottom:2px solid #00f7ff;
+}
+nav ul{display:flex;list-style:none;gap:12px;}
+nav ul li a{color:white;text-decoration:none;font-weight:bold;padding:6px 10px;}
+nav img{display:block}
+
+/* HEADER */
+.header{
+    padding-top:120px;
+    text-align:center;
+}
+.header h1{
+    font-size:40px;
+    color:#00f7ff;
+    text-shadow:0 0 25px #00f7ff;
+}
+
+/* SEARCH */
+#searchGames{
+margin-top:10px;
+width:60%;
+padding:12px;
+border-radius:10px;
+border:2px solid #00f7ff;
+background:#0b0b14;
+color:white;
+font-size:16px;
+box-shadow:0 0 25px #00f7ff;
+}
+
+/* CATEGORY BOX */
+.category{
+    width:90%;
+    margin:25px auto;
+    border-radius:16px;
+    border:2px solid rgba(0,247,255,0.7);
+    background:linear-gradient(145deg,rgba(11,11,20,.7),rgba(0,0,0,.6));
+    box-shadow:0 0 40px rgba(0,247,255,.4);
+    backdrop-filter:blur(10px);
+    overflow:hidden;
+}
+
+/* CATEGORY TITLE */
+.category-title{
+    padding:18px;
+    font-size:22px;
+    font-weight:bold;
+    cursor:pointer;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+
+    background:linear-gradient(to right,#001c2e,#003b5b);
+    border-bottom:2px solid #00f7ff;
+    color:#00f7ff;
+    text-shadow:0 0 15px #00f7ff;
+    transition:.4s;
+}
+.category-title:hover{box-shadow:0 0 40px #00f7ff inset;}
+.category-title span{font-size:25px;transition:.4s;}
+.category.open span{transform:rotate(180deg);}
+
+/* DROPDOWN ANIMATION */
+.category-content{
+    max-height:0;
+    overflow:hidden;
+    transition:max-height .6s ease,padding .3s;
+    padding:0 15px;
+    opacity:0;
+}
+.category.open .category-content{
+    max-height:1200px;
+    padding:15px;
+    opacity:1;
+}
+
+/* GAME CARDS */
+.games-grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+gap:20px;
+}
+
+.game-card{
+background:#0b0b14d9;
+border-radius:18px;
+padding:15px;
+border:2px solid #00f7ff;
+text-align:center;
+box-shadow:0 0 35px rgba(0,247,255,.4),
+           inset 0 0 20px rgba(0,247,255,.2);
+transition:.4s;
+}
+.game-card:hover{
+transform:scale(1.05);
+box-shadow:0 0 60px #00f7ff;
+}
+.game-card img{
+width:100%;
+height:260px;
+object-fit:cover;
+border-radius:12px;
+}
+.game-card h3{margin:8px 0;color:#00f7ff;}
+.game-card p{color:#ccc;font-size:13px;}
+
+.game-btn{
+display:inline-block;
+margin-top:8px;
+padding:8px 10px;
+background:#00f7ff;
+color:black;
+border-radius:6px;
+text-decoration:none;
+font-weight:bold;
+box-shadow:0 0 30px #00f7ff;
+transition:.3s;
+}
+.game-btn:hover{
+transform:scale(1.1);
+box-shadow:0 0 60px #00f7ff;
+}
+
+/* FOOTER */
+footer{
+margin-top:40px;
+padding:25px;
+text-align:center;
+background:#0b0b14d9;
+box-shadow:0 -5px 30px #00f7ff;
+}
+footer h2{color:#00f7ff;text-shadow:0 0 20px #00f7ff;}
+footer p{color:#ccc;font-size:14px;}
+logo{
+    height:60px;
+    width:85px;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+}
+
+.logo img{
+    height:100%;
+    width:100%;
+    object-fit:cover;
+    border-radius:8px;
+    box-shadow:0 0 20px #00f7ff;
+}
+
+</style>
+</head>
+
+<body>
+
+<nav>
+<img src="Images/logo.jpg" width="80">
+<ul>
+<li><a href="index.html">Home</a></li>
+<li><a href="GamesList.html">GamesList</a></li>
+<li><a href="AboutUs.html">About Us</a></li>
+<li><a href="Categories.html">Categories</a></li>
+<li><a href="Support.html">Support</a></li>
+</ul>
+</nav>
+
+<div class="header">
+<h1>All Games Collection</h1>
+<input id="searchGames" type="text" placeholder="Search Games...">
+</div>
+
+<!-- ================= ACTION ================= -->
+<div class="category">
+<div class="category-title">Action Games ⭐ <span>▼</span></div>
+<div class="category-content">
+<div class="games-grid">
+
+<div class="game-card">
+<img src="Images/gta 5.jpg">
+<h3>GTA V</h3>
+<p>Open world action crime.</p>
+<a class="game-btn" target="_blank" href="https://store.rockstargames.com/game/buy-gta-v">Download</a>
+</div>
+
+<div class="game-card">
+<img src="Images/rdr2.jpg">
+<h3>Red Dead Redemption 2</h3>
+<p>Legendary wild west.</p>
+<a class="game-btn" target="_blank" href="https://store.rockstargames.com/game/buy-red-dead-redemption-2">Download</a>
+</div>
+
+<div class="game-card">
+<img src="Images/gow4.jpg">
+<h3>God of War Ragnarok</h3>
+<p>Epic Mythical Adventure.</p>
+<a class="game-btn" target="_blank" href="https://store.playstation.com">Download</a>
+</div>
+
+</div>
+</div>
+</div>
+
+<!-- ================= RPG ================= -->
+<div class="category">
+<div class="category-title">RPG Games 🎮 <span>▼</span></div>
+<div class="category-content">
+<div class="games-grid">
+
+<div class="game-card">
+<img src="Images/eiden.jpg">
+<h3>Elden Ring</h3>
+<p>Open world fantasy RPG.</p>
+<a class="game-btn" target="_blank" href="https://store.steampowered.com/app/1245620/ELDEN_RING/">Download</a>
+</div>
+
+<div class="game-card">
+<img src="Images/cyberpunk.jpg">
+<h3>Cyberpunk 2077</h3>
+<p>Futuristic RPG world.</p>
+<a class="game-btn" target="_blank" href="https://store.steampowered.com/app/1091500/Cyberpunk_2077/">Download</a>
+</div>
+
+<div class="game-card">
+<img src="Images/ac.jpg">
+<h3>Assassin’s Creed Valhalla</h3>
+<p>Epic Viking Saga.</p>
+<a class="game-btn" target="_blank" href="https://store.ubisoft.com">Download</a>
+</div>
+
+</div>
+</div>
+</div>
+
+<!-- ================= HORROR ================= -->
+<div class="category">
+<div class="category-title">Horror Games 👻 <span>▼</span></div>
+<div class="category-content">
+<div class="games-grid">
+
+<div class="game-card">
+<img src="Images/re.jpg">
+<h3>Resident Evil Village</h3>
+<p>Scary survival horror.</p>
+<a class="game-btn" target="_blank" href="https://store.steampowered.com/app/1196590/Resident_Evil_Village/">Download</a>
+</div>
+
+</div>
+</div>
+</div>
+
+<!-- ================= SPORTS ================= -->
+<div class="category">
+<div class="category-title">Sports Games 🏆 <span>▼</span></div>
+<div class="category-content">
+<div class="games-grid">
+
+<div class="game-card">
+<img src="Images/wwe 2k20.jpg">
+<h3>WWE 2K20</h3>
+<p>Wrestling madness.</p>
+<a class="game-btn" target="_blank" href="https://store.steampowered.com/app/1015500/WWE_2K20/">Download</a>
+</div>
+
+</div>
+</div>
+</div>
+
+<!-- ================= FIGHTING ================= -->
+<div class="category">
+<div class="category-title">Fighting Games 🥊 <span>▼</span></div>
+<div class="category-content">
+<div class="games-grid">
+
+<div class="game-card">
+<img src="Images/tekken 8.jpg">
+<h3>TEKKEN 8</h3>
+<p>Next-gen Fighting.</p>
+<a class="game-btn" target="_blank" href="https://store.steampowered.com/app/1778820/TEKKEN_8/">Download</a>
+</div>
+
+</div>
+</div>
+</div>
+
+<footer>
+<h2>DGaming</h2>
+<p>© 2025 DGaming. All Rights Reserved.</p>
+</footer>
+
+<script>
+// SEARCH FILTER
+let search = document.getElementById("searchGames");
+let cards = document.querySelectorAll(".game-card");
+
+search.onkeyup = () => {
+ let text = search.value.toLowerCase();
+ cards.forEach(card=>{
+ let name = card.querySelector("h3").innerText.toLowerCase();
+ card.style.display = name.includes(text) ? "block" : "none";
+ });
+};
+
+// DROPDOWN (Accordion)
+document.querySelectorAll(".category").forEach(cat=>{
+cat.querySelector(".category-title").addEventListener("click",()=>{
+document.querySelectorAll(".category").forEach(c=>{
+if(c!==cat) c.classList.remove("open");
+});
+cat.classList.toggle("open");
+});
+});
+</script>
+
+</body>
+</html>

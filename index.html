@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>DGaming</title>
+
+<style>
+*
+{
+    
+    margin:0;padding:0;box-sizing:border-box;font-family:Arial,sans-serif;
+
+
+}
+body{
+    background:url("Images/background.jpg") no-repeat center center fixed;
+    background-size:cover;
+    color:white;
+}
+
+nav{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:5px 10px;
+box-shadow:0 0 20px #00f7ff;
+}
+nav ul{display:flex;list-style:none;gap:20px;}
+nav ul li a{color:white;text-decoration:none;font-weight:bold;}
+
+.nav-search input{
+padding:8px 12px;
+border-radius:8px;
+border:2px solid #00f7ff;
+background:#0b0b14;
+color:white;
+box-shadow:0 0 20px #00f7ff;
+outline:none;
+}
+
+.hero{padding:40px;}
+
+.cards-container{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:25px;
+}
+
+.card{
+background:#141428;
+border-radius:15px;
+overflow:hidden;
+box-shadow:0 0 20px rgba(0,247,255,0.2);
+transition:.4s;
+}
+.card:hover{
+transform:translateY(-8px);
+box-shadow:0 0 30px #00f7ff;
+}
+
+.card img{
+width:100%;
+height:220px;
+object-fit:cover;
+}
+
+.card-content{padding:18px;}
+.card-content h3{margin-bottom:8px;}
+.card-content p{color:#ccc;margin-bottom:12px;}
+
+.card-btn{
+display:inline-block;
+padding:10px 15px;
+background:#00f7ff;
+color:black;
+text-decoration:none;
+font-weight:bold;
+border-radius:5px;
+}
+
+footer{
+margin-top:40px;
+padding:25px;
+text-align:center;
+background:#0b0b14;
+box-shadow:0 -5px 30px #00f7ff;
+}
+footer h2{color:#00f7ff;text-shadow:0 0 20px #00f7ff;}
+footer p{color:#ccc;}
+</style>
+</head>
+
+<body>
+
+<nav>
+<img src="Images/logo.jpg" width="80">
+
+<ul>
+<li><a href="index.html">Home</a></li>
+<li><a href="GamesList.html">GamesList</a></li>
+<li><a href="AboutUs.html">About Us</a></li>
+<li><a href="Categories.html">Categories</a></li>
+<li><a href="Support.html">Support</a></li>
+</ul>
+
+<div class="nav-search">
+<input id="searchIndex" type="text" placeholder="Search Games...">
+</div>
+</nav>
+
+<div class="hero">
+
+<div class="cards-container" id="indexGames">
+
+<!-- ORIGINAL GAMES -->
+<div class="card"><img src="Images/gow4.jpg"><div class="card-content"><h3>God of War Ragnarok</h3><p>Epic action adventure.</p><a class="card-btn" href="https://store.playstation.com" target="_blank">Download Now</a></div></div>
+
+<div class="card"><img src="Images/cyberpunk.jpg"><div class="card-content"><h3>Cyberpunk 2077</h3><p>Futuristic RPG world.</p><a class="card-btn" href="https://store.steampowered.com/app/1091500/Cyberpunk_2077/" target="_blank">Download Now</a></div></div>
+
+<div class="card"><img src="Images/rdr2.jpg"><div class="card-content"><h3>Red Dead Redemption 2</h3><p>Wild west journey.</p><a class="card-btn" href="https://store.rockstargames.com/game/buy-red-dead-redemption-2" target="_blank">Download Now</a></div></div>
+
+<div class="card"><img src="Images/gta 5.jpg"><div class="card-content"><h3>GTA V</h3><p>City crime gameplay.</p><a class="card-btn" href="https://store.rockstargames.com/game/buy-gta-v" target="_blank">Download Now</a></div></div>
+
+<div class="card"><img src="Images/ac.jpg"><div class="card-content"><h3>Assassin’s Creed Valhalla</h3><p>Viking adventure.</p><a class="card-btn" href="https://store.ubisoft.com" target="_blank">Download Now</a></div></div>
+
+<div class="card"><img src="Images/wwe 2k20.jpg"><div class="card-content"><h3>WWE 2K20</h3><p>Wrestling action.</p><a class="card-btn" href="https://store.steampowered.com/app/1015500/WWE_2K20/" target="_blank">Download Now</a></div></div>
+
+<div class="card"><img src="Images/re.jpg"><div class="card-content"><h3>Resident Evil Village</h3><p>Survival horror.</p><a class="card-btn" href="https://store.steampowered.com/app/1196590/Resident_Evil_Village/" target="_blank">Download Now</a></div></div>
+
+<div class="card"><img src="Images/tekken 8.jpg"><div class="card-content"><h3>Tekken 8</h3><p>Martial arts combat.</p><a class="card-btn" href="https://store.steampowered.com/app/1778820/TEKKEN_8/" target="_blank">Download Now</a></div></div>
+
+<div class="card"><img src="Images/eiden.jpg"><div class="card-content"><h3>Elden Ring</h3><p>Open world fantasy RPG.</p><a class="card-btn" href="https://store.steampowered.com/app/1245620/ELDEN_RING/" target="_blank">Download Now</a></div></div>
+
+<div class="card"><img src="Images/minecraft.jpg"><div class="card-content"><h3>Minecraft</h3><p>Creative sandbox.</p><a class="card-btn" href="https://www.minecraft.net" target="_blank">Download Now</a></div></div>
+
+<div class="card"><img src="Images/pop.jpg"><div class="card-content"><h3>Prince Of Persia Warriors Within</h3><p>Legendary adventure.</p><a class="card-btn" href="https://store.steampowered.com/app/13500/" target="_blank">Download Now</a></div></div>
+
+<!-- EXTRA CDN GAMES (NOW FIXED IN GRID) -->
+<div class="card"><img src="https://cdn.akamai.steamstatic.com/steam/apps/1817070/header.jpg"><div class="card-content"><h3>Marvel Spider-Man</h3><p>Be the superhero.</p><a class="card-btn" href="https://store.steampowered.com/app/1817070/" target="_blank">Download</a></div></div>
+
+<div class="card"><img src="https://cdn.akamai.steamstatic.com/steam/apps/2215430/header.jpg"><div class="card-content"><h3>Ghost of Tsushima</h3><p>Samurai open world.</p><a class="card-btn" href="https://store.steampowered.com/app/2215430/" target="_blank">Download</a></div></div>
+
+<div class="card"><img src="https://cdn.akamai.steamstatic.com/steam/apps/1151640/header.jpg"><div class="card-content"><h3>Horizon Zero Dawn</h3><p>Robot wild adventure.</p><a class="card-btn" href="https://store.steampowered.com/app/1151640/" target="_blank">Download</a></div></div>
+
+<div class="card"><img src="https://cdn.akamai.steamstatic.com/steam/apps/812140/header.jpg"><div class="card-content"><h3>AC Odyssey</h3><p>Ancient Greece.</p><a class="card-btn" href="https://store.steampowered.com/app/812140/" target="_blank">Download</a></div></div>
+
+<div class="card"><img src="https://cdn.akamai.steamstatic.com/steam/apps/582010/header.jpg"><div class="card-content"><h3>Monster Hunter World</h3><p>Hunt giant beasts.</p><a class="card-btn" href="https://store.steampowered.com/app/582010/" target="_blank">Download</a></div></div>
+
+<div class="card"><img src="https://cdn.akamai.steamstatic.com/steam/apps/2050650/header.jpg"><div class="card-content"><h3>Resident Evil 4 Remake</h3><p>Legendary horror.</p><a class="card-btn" href="https://store.steampowered.com/app/2050650/" target="_blank">Download</a></div></div>
+
+<div class="card"><img src="https://cdn.akamai.steamstatic.com/steam/apps/730/header.jpg"><div class="card-content"><h3>CS2</h3><p>Legend FPS.</p><a class="card-btn" href="https://store.steampowered.com/app/730/" target="_blank">Download</a></div></div>
+
+<div class="card"><img src="https://cdn.akamai.steamstatic.com/steam/apps/578080/header.jpg"><div class="card-content"><h3>PUBG</h3><p>Battle Royale.</p><a class="card-btn" href="https://store.steampowered.com/app/578080/" target="_blank">Download</a></div></div>
+
+<div class="card"><img src="https://cdn.akamai.steamstatic.com/steam/apps/1551360/header.jpg"><div class="card-content"><h3>Forza Horizon 5</h3><p>Open world racing.</p><a class="card-btn" href="https://store.steampowered.com/app/1551360/" target="_blank">Download</a></div></div>
+
+</div>
+</div>
+
+<footer>
+<h2>DGaming</h2>
+<p>© 2025 DGaming. All Rights Reserved.</p>
+</footer>
+
+<script>
+let searchBox = document.getElementById("searchIndex");
+let cards = document.querySelectorAll("#indexGames .card");
+
+searchBox.onkeyup = () => {
+  
+  let text = searchBox.value.toLowerCase();
+
+  cards.forEach(card => {
+    let name = card.querySelector("h3").innerText.toLowerCase();
+
+    if (name.includes(text)) {
+      card.style.display = "block";   // show card
+    } else {
+      card.style.display = "none";    // hide card
+    }
+  });
+
+};
+
+</script>
+
+</body>
+</html>
